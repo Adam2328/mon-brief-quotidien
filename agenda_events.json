@@ -20,10 +20,6 @@
     "premiere_apparition": "2026-11-19"
   },
   {
-    "point": "Semaine du 09/11 :: europe :: macro :: Publication PIB UK T3",
-    "premiere_apparition": "2026-11-07"
-  },
-  {
     "point": "Semaine du 16/11 :: usa :: corp :: Résultats d'entreprises importantes",
     "premiere_apparition": "2026-11-14"
   },
@@ -168,6 +164,22 @@
     "premiere_apparition": "2026-11-28"
   },
   {
+    "point": "01/12 :: asie :: macro :: Balance courante Japon (Nov)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "01/12 :: asie :: macro :: Enquête marché obligataire Japon (Nov)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "01/12 :: europe :: corp :: CHRISTIAN DIOR Détach. dividendes",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "01/12 :: usa :: corp :: MARVELL TECH Résultats",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
     "point": "10/11-11/11 :: asie :: tech :: Sommet Finnovex Moyen-Orient",
     "premiere_apparition": "2026-11-10"
   },
@@ -236,6 +248,38 @@
     "premiere_apparition": "2026-11-28"
   },
   {
+    "point": "02/12 :: asie :: macro :: Base monétaire Japon (Nov)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "02/12 :: asie :: macro :: Taux intérêt moyens Japon (Oct)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "02/12 :: asie :: mkt-n :: Comptes BOJ (30 Nov)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "02/12 :: europe :: geo :: Paris Economic Forum",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "02/12 :: europe :: corp :: ARCELORMITTAL Paiement dividendes",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "02/12 :: europe :: corp :: THALES Détach. dividendes",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "02/12 :: europe :: corp :: SAFE AGO",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "02/12 :: europe :: corp :: PET SERVICE Résultats T3",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
     "point": "09/12 :: usa :: mkt-n :: Décision taux FOMC",
     "premiere_apparition": "2026-11-10"
   },
@@ -266,6 +310,22 @@
   {
     "point": "09/12 :: global :: mkt-n :: Bank of Canada Rate Decision",
     "premiere_apparition": "2026-11-28"
+  },
+  {
+    "point": "09/12 :: usa :: mkt-n :: Décision taux FED & Proj. éco.",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "09/12 :: asie :: macro :: Masse monétaire Japon (Nov)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "09/12 :: usa :: corp :: ROYAL BANK OF CANADA Résultats",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "09/12 :: usa :: corp :: TD BANK Résultats",
+    "premiere_apparition": "2026-11-29"
   },
   {
     "point": "17/12 :: europe :: mkt-n :: Décision taux BCE",
@@ -340,6 +400,14 @@
     "premiere_apparition": "2026-11-28"
   },
   {
+    "point": "17/12 :: global :: tech :: Conférence de Paris (Jour 2)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "17/12 :: asie :: macro :: Comptes flux financiers Japon T3 (Prél.)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
     "point": "04/12 :: usa :: macro :: Rapport Emploi US (NFP)",
     "premiere_apparition": "2026-11-12"
   },
@@ -386,6 +454,18 @@
   {
     "point": "04/12 :: usa :: macro :: Confiance Consommateurs Michigan Prelim (Déc)",
     "premiere_apparition": "2026-11-28"
+  },
+  {
+    "point": "04/12 :: europe :: corp :: THALES Paiement dividendes",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "04/12 :: europe :: corp :: RAMSAY GEN SANTE AGA",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "04/12 :: europe :: corp :: CLARANOVA SE AGA",
+    "premiere_apparition": "2026-11-29"
   },
   {
     "point": "08/12 :: usa :: mkt-n :: FOMC Début Réunion",
@@ -456,6 +536,10 @@
     "premiere_apparition": "2026-11-28"
   },
   {
+    "point": "08/12 :: asie :: macro :: Chiffres inst. financières Japon (Nov)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
     "point": "10/12 :: usa :: macro :: US CPI (Nov)",
     "premiere_apparition": "2026-11-13"
   },
@@ -484,6 +568,22 @@
     "premiere_apparition": "2026-11-28"
   },
   {
+    "point": "10/12 :: europe :: mkt-n :: Décision taux Banque Nat. Suisse",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "10/12 :: asie :: macro :: Indice prix biens entreprises Japon (Nov)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "10/12 :: asie :: macro :: Chiffres transactions échouées Japon (Nov)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "10/12 :: asie :: mkt-n :: Comptes BOJ (10 Dec)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
     "point": "15/12 :: usa :: macro :: US PPI (Nov)",
     "premiere_apparition": "2026-11-13"
   },
@@ -502,6 +602,10 @@
   {
     "point": "15/12 :: europe :: macro :: UK Taux Chômage (Oct)",
     "premiere_apparition": "2026-11-26"
+  },
+  {
+    "point": "15/12 :: asie :: macro :: Rapport Tankan Japon (Complet)",
+    "premiere_apparition": "2026-11-29"
   },
   {
     "point": "16/12 :: usa :: macro :: US Retail Sales (Nov)",
@@ -536,6 +640,18 @@
     "premiere_apparition": "2026-11-28"
   },
   {
+    "point": "16/12 :: usa :: macro :: PMI Flash US (Dec)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "16/12 :: global :: geo :: Conférence de Paris (Jour 1)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "16/12 :: asie :: macro :: Balance courante BOJ par secteur (Nov)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
     "point": "18/12 :: asie :: mkt-n :: BoJ Décision Taux",
     "premiere_apparition": "2026-11-13"
   },
@@ -568,6 +684,26 @@
     "premiere_apparition": "2026-11-26"
   },
   {
+    "point": "07/12 :: asie :: mkt-n :: Opérations marché BOJ (Nov)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "07/12 :: asie :: mkt-n :: Transactions BOJ avec gouv. (Nov)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "07/12 :: asie :: macro :: Base monétaire et transactions BOJ (Nov)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "07/12 :: asie :: macro :: Indice activité consommation Japon",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "07/12 :: asie :: macro :: Encours marché monétaire Japon (Nov)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
     "point": "08-09/12 :: usa :: mkt-n :: Réunion FOMC / Décision taux",
     "premiere_apparition": "2026-11-15"
   },
@@ -594,6 +730,10 @@
   {
     "point": "14/12 :: asie :: macro :: Chine Ventes Détail (Nov)",
     "premiere_apparition": "2026-11-28"
+  },
+  {
+    "point": "14/12 :: asie :: macro :: Rapport Tankan Japon (Dec)",
+    "premiere_apparition": "2026-11-29"
   },
   {
     "point": "14-15/12 :: global :: geo :: Sommet des leaders G20",
@@ -626,6 +766,38 @@
   {
     "point": "30/11 :: usa :: macro :: Dallas Fed Indice Manufacturier (Nov)",
     "premiere_apparition": "2026-11-28"
+  },
+  {
+    "point": "30/11 :: asie :: mkt-n :: Discours Gov BOJ Ueda",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "30/11 :: asie :: macro :: Statistiques paiements Japon (Oct)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "30/11 :: europe :: corp :: GEA Chiffre Affaires T4",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "30/11 :: europe :: corp :: LEXIBOOK Résultats S1",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "30/11 :: europe :: corp :: MASTRAD Rapport Annuel",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "30/11 :: europe :: corp :: JACQUES BOGART AGO",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "30/11 :: europe :: corp :: ARTEA REGROUPEES Résultats S1",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "30/11 :: europe :: corp :: NACON Résultats S1",
+    "premiere_apparition": "2026-11-29"
   },
   {
     "point": "03/12 :: usa :: macro :: Challenger Suppressions Emplois US",
@@ -674,6 +846,18 @@
   {
     "point": "03/12 :: usa :: macro :: ISM Services (Nov)",
     "premiere_apparition": "2026-11-28"
+  },
+  {
+    "point": "03/12 :: asie :: macro :: Projections balance courante Japon (Dec)",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "03/12 :: europe :: corp :: PIERRE & VACANCES Résultats annuels",
+    "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "03/12 :: europe :: corp :: LVMH Paiement dividendes",
+    "premiere_apparition": "2026-11-29"
   },
   {
     "point": "06/12-09/12 :: global :: geo :: US-Africa Business Summit",
