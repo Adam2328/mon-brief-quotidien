@@ -260,6 +260,14 @@
     "premiere_apparition": "2026-11-30"
   },
   {
+    "point": "02/12 :: usa :: macro :: ADP Private Payrolls USA",
+    "premiere_apparition": "2026-12-01"
+  },
+  {
+    "point": "02/12 :: europe :: macro :: Taux Chômage Eurozone",
+    "premiere_apparition": "2026-12-01"
+  },
+  {
     "point": "09/12 :: usa :: mkt-n :: Décision taux FOMC",
     "premiere_apparition": "2026-11-10"
   },
@@ -310,6 +318,10 @@
   {
     "point": "09/12 :: usa :: corp :: Résultats Adobe",
     "premiere_apparition": "2026-11-30"
+  },
+  {
+    "point": "09/12 :: usa :: macro :: Projections Économiques FOMC (dot plot)",
+    "premiere_apparition": "2026-12-01"
   },
   {
     "point": "17/12 :: europe :: mkt-n :: Décision taux BCE",
@@ -456,6 +468,10 @@
     "premiere_apparition": "2026-11-29"
   },
   {
+    "point": "04/12 :: usa :: macro :: Rapport Emploi NFP USA (Nov)",
+    "premiere_apparition": "2026-12-01"
+  },
+  {
     "point": "08/12 :: usa :: mkt-n :: FOMC Début Réunion",
     "premiere_apparition": "2026-11-13"
   },
@@ -576,6 +592,10 @@
     "premiere_apparition": "2026-11-30"
   },
   {
+    "point": "10/12 :: usa :: macro :: Inflation CPI USA (Nov)",
+    "premiere_apparition": "2026-12-01"
+  },
+  {
     "point": "15/12 :: usa :: macro :: US PPI (Nov)",
     "premiere_apparition": "2026-11-13"
   },
@@ -598,6 +618,14 @@
   {
     "point": "15/12 :: asie :: macro :: Rapport Tankan Japon (Complet)",
     "premiere_apparition": "2026-11-29"
+  },
+  {
+    "point": "15/12 :: usa :: macro :: Inflation PPI USA (Nov)",
+    "premiere_apparition": "2026-12-01"
+  },
+  {
+    "point": "15/12 :: uk :: macro :: Marché du Travail UK (Nov)",
+    "premiere_apparition": "2026-12-01"
   },
   {
     "point": "16/12 :: usa :: macro :: US Retail Sales (Nov)",
@@ -644,6 +672,10 @@
     "premiere_apparition": "2026-11-29"
   },
   {
+    "point": "16/12 :: usa :: macro :: Ventes au Détail USA (Nov)",
+    "premiere_apparition": "2026-12-01"
+  },
+  {
     "point": "18/12 :: asie :: mkt-n :: BoJ Décision Taux",
     "premiere_apparition": "2026-11-13"
   },
@@ -662,6 +694,10 @@
   {
     "point": "18/12 :: europe :: geo :: Sommet Leaders Européens Jour 2",
     "premiere_apparition": "2026-11-28"
+  },
+  {
+    "point": "18/12 :: uk :: macro :: Ventes au Détail UK (Nov)",
+    "premiere_apparition": "2026-12-01"
   },
   {
     "point": "07/12 :: europe :: macro :: PIB Eurozone Q3 2026 (Est. complètes)",
@@ -730,66 +766,6 @@
   {
     "point": "14-15/12 :: global :: geo :: Sommet des leaders G20",
     "premiere_apparition": "2026-11-17"
-  },
-  {
-    "point": "30/11 :: europe :: macro :: Baromètre conjoncturel KOF Novembre",
-    "premiere_apparition": "2026-11-18"
-  },
-  {
-    "point": "30/11 :: europe :: macro :: PIB Suisse T3",
-    "premiere_apparition": "2026-11-18"
-  },
-  {
-    "point": "30/11 :: asie :: macro :: Chine Indices PMI (Nov)",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "30/11 :: europe :: macro :: Allemagne Ventes Détail (Nov)",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "30/11 :: europe :: macro :: Allemagne Inflation Prelim (Nov)",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "30/11 :: usa :: macro :: Chicago PMI (Nov)",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "30/11 :: usa :: macro :: Dallas Fed Indice Manufacturier (Nov)",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "30/11 :: asie :: mkt-n :: Discours Gov BOJ Ueda",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "30/11 :: asie :: macro :: Statistiques paiements Japon (Oct)",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "30/11 :: europe :: corp :: GEA Chiffre Affaires T4",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "30/11 :: europe :: corp :: LEXIBOOK Résultats S1",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "30/11 :: europe :: corp :: MASTRAD Rapport Annuel",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "30/11 :: europe :: corp :: JACQUES BOGART AGO",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "30/11 :: europe :: corp :: ARTEA REGROUPEES Résultats S1",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "30/11 :: europe :: corp :: NACON Résultats S1",
-    "premiere_apparition": "2026-11-29"
   },
   {
     "point": "03/12 :: usa :: macro :: Challenger Suppressions Emplois US",
@@ -888,12 +864,20 @@
     "premiere_apparition": "2026-11-30"
   },
   {
+    "point": "23/12 :: usa :: macro :: PIB T3 2026 (3e estim.)",
+    "premiere_apparition": "2026-12-01"
+  },
+  {
     "point": "11/12 :: usa :: macro :: Actifs et passifs banques US (H.8)",
     "premiere_apparition": "2026-11-23"
   },
   {
     "point": "11/12 :: usa :: geo :: Financement Gouvernemental US",
     "premiere_apparition": "2026-11-28"
+  },
+  {
+    "point": "11/12 :: uk :: macro :: PIB mensuel UK (Oct)",
+    "premiere_apparition": "2026-12-01"
   },
   {
     "point": "06/12 :: global :: ai :: NeurIPS (jusqu'au 12/12)",
