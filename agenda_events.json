@@ -1,9 +1,5 @@
 [
   {
-    "point": "Semaine du 16/11 :: global :: geo :: Sommet APEC Shenzhen",
-    "premiere_apparition": "2026-11-16"
-  },
-  {
     "point": "09/12 :: usa :: mkt-n :: Décision taux FOMC",
     "premiere_apparition": "2026-11-10"
   },
@@ -370,38 +366,6 @@
   {
     "point": "18/12 :: uk :: macro :: Ventes au Détail UK (Nov)",
     "premiere_apparition": "2026-12-01"
-  },
-  {
-    "point": "07/12 :: europe :: macro :: PIB Eurozone Q3 2026 (Est. complètes)",
-    "premiere_apparition": "2026-11-15"
-  },
-  {
-    "point": "07/12 :: global :: tech :: ICHOM (jusqu'au 9/12)",
-    "premiere_apparition": "2026-11-24"
-  },
-  {
-    "point": "07/12 :: europe :: macro :: Eurozone Évolution Emploi T3",
-    "premiere_apparition": "2026-11-26"
-  },
-  {
-    "point": "07/12 :: asie :: mkt-n :: Opérations marché BOJ (Nov)",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "07/12 :: asie :: mkt-n :: Transactions BOJ avec gouv. (Nov)",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "07/12 :: asie :: macro :: Base monétaire et transactions BOJ (Nov)",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "07/12 :: asie :: macro :: Indice activité consommation Japon",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "07/12 :: asie :: macro :: Encours marché monétaire Japon (Nov)",
-    "premiere_apparition": "2026-11-29"
   },
   {
     "point": "17-18/12 :: europe :: geo :: Sommet Conseil Européen",
