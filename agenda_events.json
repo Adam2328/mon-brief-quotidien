@@ -140,78 +140,6 @@
     "premiere_apparition": "2026-11-30"
   },
   {
-    "point": "08/12 :: usa :: mkt-n :: FOMC Début Réunion",
-    "premiere_apparition": "2026-11-13"
-  },
-  {
-    "point": "08/12 :: australie :: macro :: Réunion RBA Politique Monétaire",
-    "premiere_apparition": "2026-11-24"
-  },
-  {
-    "point": "08/12 :: asie :: macro :: Chine Balance Commerciale (Nov)",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "08/12 :: asie :: macro :: Australie Décision Taux (RBA)",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "08/12 :: usa :: corp :: Academy Sports Earnings",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "08/12 :: usa :: corp :: AeroVironment Earnings",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "08/12 :: usa :: corp :: AutoZone Earnings",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "08/12 :: usa :: corp :: Braze Earnings",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "08/12 :: usa :: corp :: Broadcom Earnings",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "08/12 :: usa :: corp :: Casey's General Stores Earnings",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "08/12 :: usa :: mkt-n :: FOMC Meeting Day 1",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "08/12 :: usa :: corp :: G-III Apparel Group Earnings",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "08/12 :: usa :: corp :: GameStop Earnings",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "08/12 :: usa :: corp :: Korn Ferry Earnings",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "08/12 :: global :: mkt-n :: RBA Monetary Policy Meeting",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "08/12 :: usa :: corp :: Synopsys Earnings",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "08/12 :: usa :: corp :: Thor Industries Earnings",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "08/12 :: asie :: macro :: Chiffres inst. financières Japon (Nov)",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
     "point": "10/12 :: usa :: macro :: US CPI (Nov)",
     "premiere_apparition": "2026-11-13"
   },
@@ -390,10 +318,6 @@
   {
     "point": "14/12 :: asie :: macro :: Rapport Tankan Japon (Dec)",
     "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "14-15/12 :: global :: geo :: Sommet des leaders G20",
-    "premiere_apparition": "2026-11-17"
   },
   {
     "point": "06/12-09/12 :: global :: geo :: US-Africa Business Summit",
