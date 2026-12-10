@@ -1,61 +1,5 @@
 [
   {
-    "point": "09/12 :: usa :: mkt-n :: Décision taux FOMC",
-    "premiere_apparition": "2026-11-10"
-  },
-  {
-    "point": "09/12 :: usa :: macro :: Réunion FOMC (décision taux)",
-    "premiere_apparition": "2026-11-17"
-  },
-  {
-    "point": "09/12 :: global :: macro :: Décision taux Banque du Canada",
-    "premiere_apparition": "2026-11-17"
-  },
-  {
-    "point": "09/12 :: usa :: macro :: Décision taux FED + Projections",
-    "premiere_apparition": "2026-11-22"
-  },
-  {
-    "point": "09/12 :: usa :: macro :: Conférence de presse du Président de la Fed",
-    "premiere_apparition": "2026-11-23"
-  },
-  {
-    "point": "09/12 :: usa :: corp :: Résultats Broadcom",
-    "premiere_apparition": "2026-11-26"
-  },
-  {
-    "point": "09/12 :: asie :: macro :: Chine Inflation (Nov)",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "09/12 :: global :: mkt-n :: Bank of Canada Rate Decision",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "09/12 :: usa :: mkt-n :: Décision taux FED & Proj. éco.",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "09/12 :: asie :: macro :: Masse monétaire Japon (Nov)",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "09/12 :: usa :: corp :: ROYAL BANK OF CANADA Résultats",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "09/12 :: usa :: corp :: TD BANK Résultats",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "09/12 :: usa :: corp :: Résultats Adobe",
-    "premiere_apparition": "2026-11-30"
-  },
-  {
-    "point": "09/12 :: usa :: macro :: Projections Économiques FOMC (dot plot)",
-    "premiere_apparition": "2026-12-01"
-  },
-  {
     "point": "17/12 :: europe :: mkt-n :: Décision taux BCE",
     "premiere_apparition": "2026-11-10"
   },
@@ -318,10 +262,6 @@
   {
     "point": "14/12 :: asie :: macro :: Rapport Tankan Japon (Dec)",
     "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "06/12-09/12 :: global :: geo :: US-Africa Business Summit",
-    "premiere_apparition": "2026-11-18"
   },
   {
     "point": "08/12-09/12 :: usa :: mkt-n :: Réunion FOMC Fed, Décision Taux",
