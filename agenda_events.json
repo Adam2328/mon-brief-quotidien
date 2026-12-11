@@ -84,58 +84,6 @@
     "premiere_apparition": "2026-11-30"
   },
   {
-    "point": "10/12 :: usa :: macro :: US CPI (Nov)",
-    "premiere_apparition": "2026-11-13"
-  },
-  {
-    "point": "10/12 :: europe :: mkt-n :: Évaluation politique monétaire BNS",
-    "premiere_apparition": "2026-11-15"
-  },
-  {
-    "point": "10/12 :: usa :: macro :: Indice Prix Consommation US (CPI)",
-    "premiere_apparition": "2026-11-19"
-  },
-  {
-    "point": "10/12 :: usa :: macro :: Comptes financiers des États-Unis (Z.1)",
-    "premiere_apparition": "2026-11-23"
-  },
-  {
-    "point": "10/12 :: europe :: macro :: SNB Décision Taux",
-    "premiere_apparition": "2026-11-26"
-  },
-  {
-    "point": "10/12 :: usa :: corp :: Résultats Costco Wholesale",
-    "premiere_apparition": "2026-11-26"
-  },
-  {
-    "point": "10/12 :: europe :: macro :: BNS Décision Taux (Suisse)",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "10/12 :: europe :: mkt-n :: Décision taux Banque Nat. Suisse",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "10/12 :: asie :: macro :: Indice prix biens entreprises Japon (Nov)",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "10/12 :: asie :: macro :: Chiffres transactions échouées Japon (Nov)",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "10/12 :: asie :: mkt-n :: Comptes BOJ (10 Dec)",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "10/12 :: global :: geo :: Forum mondial OCDE Concurrence",
-    "premiere_apparition": "2026-11-30"
-  },
-  {
-    "point": "10/12 :: usa :: macro :: Inflation CPI USA (Nov)",
-    "premiere_apparition": "2026-12-01"
-  },
-  {
     "point": "15/12 :: usa :: macro :: US PPI (Nov)",
     "premiere_apparition": "2026-11-13"
   },
@@ -262,14 +210,6 @@
   {
     "point": "14/12 :: asie :: macro :: Rapport Tankan Japon (Dec)",
     "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "08/12-09/12 :: usa :: mkt-n :: Réunion FOMC Fed, Décision Taux",
-    "premiere_apparition": "2026-11-19"
-  },
-  {
-    "point": "16/12-17/12 :: europe :: mkt-n :: Réunion Conseil des Gouverneurs BCE, Décision Taux",
-    "premiere_apparition": "2026-11-19"
   },
   {
     "point": "23/12 :: usa :: macro :: US PIB 3ème Estimation T3 2026",
