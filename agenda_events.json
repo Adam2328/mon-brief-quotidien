@@ -84,54 +84,6 @@
     "premiere_apparition": "2026-11-30"
   },
   {
-    "point": "16/12 :: usa :: macro :: US Retail Sales (Nov)",
-    "premiere_apparition": "2026-11-13"
-  },
-  {
-    "point": "16/12 :: europe :: macro :: UK CPI (Nov)",
-    "premiere_apparition": "2026-11-13"
-  },
-  {
-    "point": "16/12 :: europe :: mkt-n :: BCE Début Réunion Politique Monétaire",
-    "premiere_apparition": "2026-11-13"
-  },
-  {
-    "point": "16/12 :: usa :: macro :: US Ventes au Détail Mensuelles Avancées",
-    "premiere_apparition": "2026-11-20"
-  },
-  {
-    "point": "16/12 :: europe :: macro :: Réunion de la BCE (Jour 1)",
-    "premiere_apparition": "2026-11-23"
-  },
-  {
-    "point": "16/12 :: europe :: macro :: Riksbank Décision Taux",
-    "premiere_apparition": "2026-11-26"
-  },
-  {
-    "point": "16/12 :: europe :: macro :: Eurozone Balance Commerciale (Oct)",
-    "premiere_apparition": "2026-11-26"
-  },
-  {
-    "point": "16/12 :: europe :: mkt-n :: BCE Conseil Gouverneurs Jour 1",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "16/12 :: usa :: macro :: PMI Flash US (Dec)",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "16/12 :: global :: geo :: Conférence de Paris (Jour 1)",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "16/12 :: asie :: macro :: Balance courante BOJ par secteur (Nov)",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "16/12 :: usa :: macro :: Ventes au Détail USA (Nov)",
-    "premiere_apparition": "2026-12-01"
-  },
-  {
     "point": "18/12 :: asie :: mkt-n :: BoJ Décision Taux",
     "premiere_apparition": "2026-11-13"
   },
