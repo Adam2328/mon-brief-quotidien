@@ -1,89 +1,5 @@
 [
   {
-    "point": "17/12 :: europe :: mkt-n :: Décision taux BCE",
-    "premiere_apparition": "2026-11-10"
-  },
-  {
-    "point": "17/12 :: europe :: mkt-n :: Décision taux BoE",
-    "premiere_apparition": "2026-11-10"
-  },
-  {
-    "point": "17/12 :: asie :: mkt-n :: Décision taux BoJ",
-    "premiere_apparition": "2026-11-10"
-  },
-  {
-    "point": "17/12 :: asie :: mkt-n :: BoJ Début Réunion Politique Monétaire",
-    "premiere_apparition": "2026-11-13"
-  },
-  {
-    "point": "17/12 :: europe :: macro :: Réunion MPC Banque d'Angleterre",
-    "premiere_apparition": "2026-11-17"
-  },
-  {
-    "point": "17/12 :: europe :: macro :: Décision de taux Banque d'Angleterre",
-    "premiere_apparition": "2026-11-17"
-  },
-  {
-    "point": "17/12 :: europe :: macro :: Inflation Eurozone (HICP Finale)",
-    "premiere_apparition": "2026-11-19"
-  },
-  {
-    "point": "17/12 :: usa :: macro :: US Nouvelles Demandes d'Allocations Chômage",
-    "premiere_apparition": "2026-11-20"
-  },
-  {
-    "point": "17/12 :: asie :: mkt-n :: Réunion de Politique Monétaire Banque du Japon (Jour 1)",
-    "premiere_apparition": "2026-11-20"
-  },
-  {
-    "point": "17/12 :: global :: geo :: Sommet UE - Discussion Succession BCE",
-    "premiere_apparition": "2026-11-21"
-  },
-  {
-    "point": "17/12 :: europe :: macro :: IPC final Zone Euro (Données de novembre)",
-    "premiere_apparition": "2026-11-23"
-  },
-  {
-    "point": "17/12 :: asie :: macro :: Réunion de la BoJ (Jour 1)",
-    "premiere_apparition": "2026-11-23"
-  },
-  {
-    "point": "17/12 :: europe :: macro :: Réunion Conseil Gouverneurs BCE",
-    "premiere_apparition": "2026-11-24"
-  },
-  {
-    "point": "17/12 :: europe :: macro :: Norges Bank Décision Taux",
-    "premiere_apparition": "2026-11-26"
-  },
-  {
-    "point": "17/12 :: usa :: corp :: Résultats Micron Technology",
-    "premiere_apparition": "2026-11-26"
-  },
-  {
-    "point": "17/12 :: usa :: corp :: Résultats Accenture",
-    "premiere_apparition": "2026-11-26"
-  },
-  {
-    "point": "17/12 :: usa :: corp :: Cintas Corporation Earnings",
-    "premiere_apparition": "2026-11-27"
-  },
-  {
-    "point": "17/12 :: europe :: geo :: Sommet Leaders Européens Jour 1",
-    "premiere_apparition": "2026-11-28"
-  },
-  {
-    "point": "17/12 :: global :: tech :: Conférence de Paris (Jour 2)",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "17/12 :: asie :: macro :: Comptes flux financiers Japon T3 (Prél.)",
-    "premiere_apparition": "2026-11-29"
-  },
-  {
-    "point": "17/12 :: usa :: corp :: Résultats Nike Inc.",
-    "premiere_apparition": "2026-11-30"
-  },
-  {
     "point": "18/12 :: asie :: mkt-n :: BoJ Décision Taux",
     "premiere_apparition": "2026-11-13"
   },
@@ -130,10 +46,6 @@
   {
     "point": "23/12 :: usa :: macro :: PIB T3 2026 (3e estim.)",
     "premiere_apparition": "2026-12-01"
-  },
-  {
-    "point": "17/12 :: corp :: Résultats Nike",
-    "premiere_apparition": "2026-11-26"
   },
   {
     "point": "Semaine du 14/12 :: usa :: macro :: Inflation CPI (Nov)",
